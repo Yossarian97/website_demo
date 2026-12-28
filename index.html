@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="sk">
+  <head>
+    <title>Andyho blog</title>
+    <meta charset="UTF-8">
+    <meta name="discription" content="Blog o neobyčajnom živote mladého muža">
+    <meta name="author" content="Andrej">
+    <meta name="keywords" content="blog, život, básne, pesničky">
+    <meta name= "viewport " content="width=device-width, initial scale=1.0"
+  </head>
+  <body style="background-color:#bfbfbf;">
+    <header>
+      <h2 style="color:green;"> Andyho blog</h2>
+      <nav>
+      </nav>
+      <hr/>
+      <a href="Page_2.html">O mne</a>
+      <a href="Page_3.html">Hudba</a>
+      <a href="Page_4.html">Básnici</a>
+      <a href="Page_5.html">Tabuľky</a>
+      <!-- <a href="Page_6.html">Divs and spans</a>
+      <a href="Page_7.html">Input</a> -->
+    </header>
+    <main>
+      <article>
+        <section>
+            <p>Vitajte na mojej stránke. Dúfam, že nebudete sklamaný/á.</p>
+            <p><h3>Informácie</h3></p>
+            <p>Stránka je slobodný priestor pre vyjadrenie mojich názorov, myšlienok, záľub, zážitkov, apod.</p>
+            <p>Ide o moju <i>prvú</i> stránku, tak Vás prosím o zhovievavosť. <b>Work in progress!</b> <p/>
+            <p><small>(stránka bude priebežne aktualizovaná...)</small></p>
+            <br/>
+        </section>
+        <aside> Vyhrajte až 1000€ s tiposom! Volajte na číslo 555 444 pre ďalšie informácie.
+        </aside>
+        <section>
+          <h2 style= "color: red;"> Novinky</h2>
+          <p style= "color: red; background-color:blue;">Štýlovanie je zábava!</p>
+          <p><h2>28.12.2026</h2></p>
+          <p>Nakoniec tú pizzu urobíme dnes. Snívalo sa mi o Red Fooovi z LMFAO, ale nerozumeli sme si navzájom. Celkovo momentálne počúvam staršie skladby z 2010s... Je to určitá nostalgia. Rovnako, ako aj Rytmus. Veľmi tieto žánre nepočúvam, ale keď je skladba dobrá, netreba byť prudérny. Obrázok nižšie charakterizuje moju náladu. </p>
+          <img width="300" height="200" src="Images and videos/cloud.jpg" title="cloud" alt="cloud">
+          <p><h2>26.12.2026</h2></p>
+          <p>Dnes je sobota. Boli sme na Železnej studničke, bolo fajn... Celkom dobré počasie. Mal som na sebe novú polokošeľu, čo mi robí radosť...Zajtra sa teším na domácu pizzu po dlhšom čase... Necítim sa na to ísť do práce v pondelok, aspoň som si vybral viac dní voľna. Bolo to múdre rozhodnutie... Vhodný obrázok vám povie o mojom dni. </p>
+            <img width="300" height="200" src="Images and videos/yellowsun.jpg" title="yellow sun" alt="yellow sun">
+          <p><h2>25.12.2026</h2></p>
+          <p>Dnes som bol von so psom. Pršalo, ale nevadilo nám to. Bol smädný, tak som mu dal veľa H<sub>2</sub>O... Túlali sme sa v Karlovke na nám. Svätého Františka. Stretli sme viacerých psíčkarov, ale s nikám si náš pes žiaľ neporozumel. Možno nabudúce. Inak sa dnes nič zaujímavé nestalo.</p>
+          <p>Ešte nie som úplný hlupák, takže viem, že 10<sup>2</sup>=100 </p>
+
+
+
+
+
+            <!-- <img src="https://www.quantamagazine.org/wp-content/uploads/2018/07/SolarFull_SeanDoran_2880FullwidthLede.jpg" alt="Slnko"/> -->
+          <!--  <a href ="https://www.quantamagazine.org/wp-content/uploads/2018/07/SolarFull_SeanDoran_2880FullwidthLede.jpg"> -->
+            <img width="300" height="200" src="Images and videos/pes.jpg" title="šťastný pes" alt="Šťastný pes">
+            <br>
+          <p>Pekný pes, že?</p>
+        <br/>
+        <p><b>Obľúbené Linky:</b></p>
+        <a href="https://www.w3schools.com/css/css_colors.asp" >CSS výber farieb</a>
+        <br>
+        <a href="https://www.sme.sk/" target="_blank" >Stránka smečka</a>
+        <br>
+        <a href="Images and videos/mačka.jpg">Mačka</a>
+        <h3>Počet návštevníkov:</h3>
+      <div id="pocet">Načítavam...</div>
+
+      <script>
+      if (!localStorage.getItem("navstevnik_zapocitany")) {
+
+          let pocet = Number(localStorage.getItem("celkovy_pocet") || 0);
+
+          pocet++;
+
+          localStorage.setItem("celkovy_pocet", pocet);
+          localStorage.setItem("navstevnik_zapocitany", "ano");
+      }
+
+      document.getElementById("pocet").textContent =
+          localStorage.getItem("celkovy_pocet") || 0;
+      </script>
+
+
+
+
+
+
+
+        </section>
+      </article>
+    </main>
+    <footer>
+      <hr/>
+      <p> <i>Všetky práva vyhradené © 2026. Obsah stránky podlieha autorovi. Porušenie sa trestá! </i></p>
+    </footer>
+
+
+
+
+
+  </body>
+</html>

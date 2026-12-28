@@ -1,0 +1,33 @@
+!DOCTYPE html
+html
+  head
+    meta charset=UTF-8
+    meta name=discription content=Blog o neobyčajnom živote mladého muža
+    titleAndyho blogtitle
+
+  head
+  body style=background-color#bfbfbf;
+
+    header
+      h2 style=colorgreen; Andyho blogh2
+      nav
+      nav
+      hr
+    a href=index.htmlViac infoa
+    header
+    main
+      article
+        section
+      
+        section
+          aside 
+          aside
+        section
+
+        section
+      article
+    main
+    footer
+      hr
+      p iVšetky práva vyhradené ©. Obsah stránky podlieha autorovi. Porušenie sa trestá! ip
+    footer

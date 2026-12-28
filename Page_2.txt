@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="discription" content="Blog o neobyčajnom živote mladého muža">
+    <title>Andyho blog</title>
+
+  </head>
+  <body style="background-color:#bfbfbf;">
+
+    <header>
+      <h2 style="color:green;"> Andyho blog</h2>
+      <nav>
+      </nav>
+      <hr/>
+    <a href="index.html">Viac info</a>
+    </header>
+    <main>
+      <article>
+        <section>
+      
+        </section>
+          <aside> 
+          </aside>
+        <section>
+
+        </section>
+      </article>
+    </main>
+    <footer>
+      <hr/>
+      <p> <i>Všetky práva vyhradené ©. Obsah stránky podlieha autorovi. Porušenie sa trestá! </i></p>
+    </footer>
+
+
+
+
+
+  </body>
+</html>

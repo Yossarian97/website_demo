@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="discription" content="Blog o neobyčajnom živote mladého muža">
+    <title>Andyho blog</title>  
+
+  </head>
+  <body>
+    <header>
+      <nav> 
+      </nav>
+    </header>
+    <main>
+      <article>
+        <section>
+        </section>
+      </article>
+    </main>
+    <footer>
+    </footer>
+
+
+
+
+
+  </body>
+</html>
